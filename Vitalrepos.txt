@@ -1,5 +1,5 @@
 Millist käsku kasutatakse Excelis uue töövihiku loomiseks?
-
+Uus
 Kuidas nimetatakse käsku, millega saab lahtri sisu kustutada?
 
 Millist käsku kasutatakse Exceli faili salvestamiseks?
