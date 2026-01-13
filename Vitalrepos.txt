@@ -7,3 +7,4 @@ Salvesta
 Kuidas nimetatakse käsku, mis võimaldab muuta teksti paksuks (Bold)?
 Paksuks
 Millist käsku kasutatakse veeru või rea lisamiseks Excelis?
+Sisesta
