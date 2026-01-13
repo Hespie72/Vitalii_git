@@ -1,9 +1,9 @@
-Millist käsku kasutatakse Excelis uue töövihiku loomiseks?
+Millist käsku kasutatakse Excelis uue töövihiku loomiseks?Fail - Uus
 
-Kuidas nimetatakse käsku, millega saab lahtri sisu kustutada?
+Kuidas nimetatakse käsku, millega saab lahtri sisu kustutada?Kustuta
 
-Millist käsku kasutatakse Exceli faili salvestamiseks?
+Millist käsku kasutatakse Exceli faili salvestamiseks? Salvesta
 
-Kuidas nimetatakse käsku, mis võimaldab muuta teksti paksuks (Bold)?
+Kuidas nimetatakse käsku, mis võimaldab muuta teksti paksuks (Bold)? täht P
 
-Millist käsku kasutatakse veeru või rea lisamiseks Excelis?
+Millist käsku kasutatakse veeru või rea lisamiseks Excelis? Lisa
