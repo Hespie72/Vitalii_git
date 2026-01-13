@@ -1,7 +1,7 @@
 Millist käsku kasutatakse Excelis uue töövihiku loomiseks?
 Uus
 Kuidas nimetatakse käsku, millega saab lahtri sisu kustutada?
-
+Delete
 Millist käsku kasutatakse Exceli faili salvestamiseks?
 
 Kuidas nimetatakse käsku, mis võimaldab muuta teksti paksuks (Bold)?
