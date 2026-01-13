@@ -1,6 +1,6 @@
 Millist käsku kasutatakse Excelis uue töövihiku loomiseks?Fail - Uus
 
-Kuidas nimetatakse käsku, millega saab lahtri sisu kustutada?
+Kuidas nimetatakse käsku, millega saab lahtri sisu kustutada?Kustuta
 
 Millist käsku kasutatakse Exceli faili salvestamiseks?
 
